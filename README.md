@@ -1,15 +1,13 @@
-<h1 align="center">Hi 👋, I'm Brandi Jefferson!</h1>
-<h3 align="center">A software developer by day! A Soldier by night (weekends)!</h3>
+<h1 align="center">Hi 👋, I'm Brandi!</h1>
+<h3 align="center">I'm an Officer in the Army Reserves who also works in Software!</h3>
 
-- 🌱 My personal GitHub is outdated, but I am learning and using Vue for my current role.
+- 🌱 My personal GitHub is an overall view of me bouncing between learning, to having a job where most my coding is done in the company repos, back to me learning. LoL Don't just my green squares. =]
   
 - 🔭 **My [portfolio](https://brandi-jeff.github.io/)** is under construction, but I'm still very proud of it and would love for you to visit!
 
-- 👨‍💻 All of my projects are available on GitHub and LinkedIn for now! My most recently completed projects are Destinations, Taco Truck, and Disney World Website.
+- 👨‍💻 All of my projects are available on GitHub. My most recent project was completing a capstone for a Software Testing Cohort I was involved in. 
 
 - 📫 How to reach me **brandi.jeff2@gmail.com**
-
-- 📄 Learn about my [experiences](https://drive.google.com/file/d/104hhFqCCQ3S1Lg4DJkcIu1WaIsGi-yhB/view?usp=sharing)!
 
 - ⚡ Fun fact **I love DIY projects!**
 
