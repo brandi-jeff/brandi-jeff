@@ -5,8 +5,6 @@
   
 - 👨‍💻 All of my projects are available on GitHub. My most recent project was completing a capstone for a Software Testing Cohort I was involved in. I am now in the process of automating the tests from that capstone project using Playwright with JS.
 
-- - 🔭 **My [portfolio](https://brandi-jeff.github.io/)** is under construction, but I'm still very proud of it and would love for you to visit!
-
 - 📫 How to reach me **brandijeff2@yahoo.com**
 
 - ⚡ Fun fact **I love DIY projects!**
