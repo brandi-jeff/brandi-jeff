@@ -3,7 +3,7 @@
 
 - 🌱 My personal GitHub is an overall view of me bouncing between learning, to having a job where most my coding is done in the company repos, back to me learning. LoL Don't just my green squares. =]
   
-- 👨‍💻 All of my projects are available on GitHub. My most recent project was completing a capstone for a Software Testing Cohort I was involved in. I am now in the process of automating the tests from that capstone project using Playwright with JS.
+- 👨‍💻 All of my projects are available on GitHub. My most recent project was completing a [capstone](https://github.com/brandi-jeff/Software-Testing-Capstone-Clean) for a Software Testing Cohort I was involved in. I am now in the process of automating the tests in my [Testing Repo](https://github.com/brandi-jeff/Software-Testing-Capstone-Tests) from that capstone project using Playwright with JS.
 
 - 📫 How to reach me **brandijeff2@yahoo.com**
 
